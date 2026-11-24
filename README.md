@@ -105,4 +105,4 @@ function makeFoo(bar, baz) {
 
 ## License
 
-The MIT License (MIT). Please see the [License file](LICENSE.md) for more information.
+The MIT License (MIT). Please see the [License file](LICENSE) for more information.
